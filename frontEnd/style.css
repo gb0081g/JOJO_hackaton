@@ -1,0 +1,411 @@
+html{
+    height: 100%;
+}
+
+body{
+    height: 100%;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+#meio{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+}
+
+/* Esquerda */
+#esquerda{
+    background-color:#333333;
+    width:20%;
+    height:auto;
+    margin: 10px;
+}
+
+#Ecima{
+    width:100%;
+    height:40%;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#logo{
+    width:50%;
+    height:50%;
+    background-color:blanchedalmond;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 90%;
+}
+
+#logoImg{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 90%;
+    object-fit: cover;
+}
+
+#EcomTitulo{
+    width:40%;
+    height:20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#EcoTitulo{
+    color: white;
+}
+
+#Atvd{
+    width:100%;
+    height:20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row; 
+}
+
+.item-atvd {
+    text-align: center;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.item-atvd h2, .item-atvd p {
+    margin: 0;
+    padding: 0;
+}
+
+ h1 {
+    font-size: 20px; 
+    color: white;
+}
+
+#Atvd h2 {
+    font-size: 40px; 
+    color: white;
+}
+
+#Atvd p {
+    font-size: 15px;
+    color: white; 
+}
+
+#Ebaixo{
+    width:100%;
+    height:35%;
+    display: flex;
+    flex-direction: column; 
+    border-bottom: 2px solid white;
+    border-top: 2px solid white;
+    box-shadow: none;
+}
+
+#btAtividade{
+    width:100%;
+    height:20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+  box-shadow: none;
+  outline: none;
+  appearance: none; /* remove estilo padrão */
+  -webkit-appearance: none; /* Chrome/Safari */
+}
+#btAtividade button:active {
+  border: 2px solid white;
+}
+
+
+
+#btnatvd{
+    width:100%;
+    height:100%;
+    color: white;
+    background-color: #333333;
+    font-size: 30px;
+    border-bottom: 2px solid white;
+}
+
+#EMbaixo{
+    width:100%;
+    height:19%;
+    background-color:#333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#EcoBaixo{
+    width: 100%;
+    height: 40%;
+    background-color:#333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#EcoMbaixo{
+    color: white;
+    font-size: 30px;
+}
+
+#icons{
+    width: 100%;
+    height: 30%;
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    
+}
+
+.icones{
+    width: 25px;
+    height: 30px;
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   padding: 20px;
+}
+
+.txtIcons{
+    color: white;
+    font-size: 13px;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+#footer{
+ width: 100%;
+    height: 20%;
+    background-color:#333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#Tfooter{
+    color: white;
+    font-size: 15px;
+}
+
+/* Direita */
+#direita{
+    background-color: aliceblue;
+    width: 80%;
+    height: auto;
+    margin: 10px;
+}
+
+#Dcima{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+}
+
+#login{
+    background-color: rgb(255, 255, 255);
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#Dlogin{
+    background-color: white;
+    width: 10%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 90%;
+}
+
+
+#btnLogin{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 60%;
+    height: 40%; 
+    
+}
+
+#Dbaixo{
+    background-color: #333333;
+    width:100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+ .tipos{
+    background-color: #333333;
+    width: 10%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+#Dmeio{
+    background-color: rgb(255, 255, 255);
+    width:100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: flex-start; 
+    padding: 20px 0;     
+    overflow-y: auto; 
+}
+
+#pag{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 7%;
+}
+
+.paginacao ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  justify-content: center;
+}
+
+.paginacao li a {
+  color: black;
+  padding: 6px 8px;
+  text-decoration: none;
+  border: 1px solid black;
+  margin: 0 2px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.paginacao li a.active {
+  background-color: #133152;
+  color: white;
+}
+
+.paginacao li a:hover:not(.active) {
+  background-color: #f2f2f2;
+}
+
+.fotoPerfil{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}   
+
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.modal input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.fechar {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#email{
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+#senha{
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+#Username {
+  color: white;      
+  font-size: 18px;    
+  font-weight: bold;  
+  margin-bottom: 10px;
+}
+
+#Username{
+    margin: 20px;
+}
+
+#overlay2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formBox {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
