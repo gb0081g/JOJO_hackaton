@@ -290,20 +290,20 @@ body{
     overflow-y: auto; 
 }
 
-#pag{
+#paginacao{
     background-color: rgb(255, 255, 255);
     width: 100%;
     height: 7%;
 }
 
-.paginacao ul {
+.pag ul {
   display: flex;
   list-style: none;
   padding: 0;
   justify-content: center;
 }
 
-.paginacao li a {
+.pag li a {
   color: black;
   padding: 6px 8px;
   text-decoration: none;
@@ -313,12 +313,12 @@ body{
   background-color: white;
 }
 
-.paginacao li a.active {
+.pag li a.active {
   background-color: #133152;
   color: white;
 }
 
-.paginacao li a:hover:not(.active) {
+.pag li a:hover:not(.active) {
   background-color: #f2f2f2;
 }
 
@@ -408,4 +408,22 @@ img {
     background: white;
     padding: 20px;
     border-radius: 10px;
+}
+
+#controlePaginas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#paginacao button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#paginacao .ativa {
+    background-color: #333;
+    color: white;
 }
